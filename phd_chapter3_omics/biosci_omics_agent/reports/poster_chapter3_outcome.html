@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chapter 3 Outcome Poster</title>
+  <style>
+    @page {
+      size: A0 landscape;
+      margin: 14mm;
+    }
+
+    :root {
+      --ink: #17212b;
+      --muted: #4e5b66;
+      --line: #cfd7dd;
+      --panel: #f7f9fa;
+      --accent: #0b6b77;
+      --accent-2: #7c4d1d;
+      --accent-3: #2f6b2f;
+      --warning: #a8461d;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #e9edf0;
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.28;
+    }
+
+    .poster {
+      width: 1189mm;
+      min-height: 841mm;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 24mm;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      gap: 14mm;
+    }
+
+    header {
+      border-bottom: 3mm solid var(--accent);
+      padding-bottom: 10mm;
+    }
+
+    h1 {
+      margin: 0 0 6mm;
+      font-size: 34mm;
+      line-height: 1.03;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      font-size: 13mm;
+      color: var(--muted);
+      max-width: 1040mm;
+    }
+
+    .meta {
+      margin-top: 7mm;
+      display: flex;
+      gap: 12mm;
+      flex-wrap: wrap;
+      font-size: 9mm;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr 1fr;
+      gap: 12mm;
+      align-items: start;
+    }
+
+    section {
+      border: 1.2mm solid var(--line);
+      background: var(--panel);
+      padding: 10mm;
+      break-inside: avoid;
+    }
+
+    .section-title {
+      margin: 0 0 6mm;
+      font-size: 15mm;
+      color: var(--accent);
+      letter-spacing: 0;
+    }
+
+    p, li, td, th {
+      font-size: 7.2mm;
+    }
+
+    p {
+      margin: 0 0 5mm;
+    }
+
+    ul, ol {
+      margin: 0;
+      padding-left: 9mm;
+    }
+
+    li {
+      margin: 0 0 3.2mm;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6mm;
+    }
+
+    .metric {
+      background: #ffffff;
+      border-left: 2mm solid var(--accent);
+      padding: 5mm 6mm;
+      min-height: 30mm;
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 17mm;
+      color: var(--accent);
+      line-height: 1;
+    }
+
+    .metric span {
+      display: block;
+      margin-top: 2mm;
+      font-size: 6.2mm;
+      color: var(--muted);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #ffffff;
+      margin-top: 5mm;
+    }
+
+    th {
+      background: var(--accent);
+      color: #ffffff;
+      text-align: left;
+      font-weight: 700;
+      padding: 3mm;
+      font-size: 6.1mm;
+    }
+
+    td {
+      border-bottom: 0.7mm solid var(--line);
+      padding: 3mm;
+      vertical-align: top;
+      font-size: 5.8mm;
+    }
+
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 4mm;
+      margin-top: 5mm;
+    }
+
+    .step {
+      background: #ffffff;
+      border-top: 2mm solid var(--accent-3);
+      padding: 5mm;
+      min-height: 31mm;
+      font-size: 6.2mm;
+    }
+
+    .step strong {
+      display: block;
+      color: var(--accent-3);
+      font-size: 7mm;
+      margin-bottom: 2mm;
+    }
+
+    .callout {
+      background: #ffffff;
+      border-left: 2mm solid var(--accent-2);
+      padding: 6mm;
+      margin-top: 5mm;
+      font-size: 7mm;
+    }
+
+    .risk {
+      border-left-color: var(--warning);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    footer {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 10mm;
+      border-top: 1.2mm solid var(--line);
+      padding-top: 8mm;
+      color: var(--muted);
+      font-size: 6mm;
+    }
+
+    footer strong {
+      color: var(--ink);
+    }
+  </style>
+</head>
+<body>
+  <main class="poster">
+    <header>
+      <h1>A Metadata-First Biosciences Research-Agent System for Chapter 3 Omics Dataset Discovery</h1>
+      <div class="subtitle">
+        Omics and Phenotypic Data Integration for Predictive Ecotoxicology and Chemical Risk Assessment.
+        Chapter 3: Mapping Chemical-Induced Transcriptomic Responses Across Resolutions.
+      </div>
+      <div class="meta">
+        <span><strong>Student:</strong> Feier Shi</span>
+        <span><strong>Affiliation:</strong> School of Biosciences, University of Birmingham — CERJ–PARC Surge Cohort</span>
+        <span><strong>Primary Supervisor:</strong> Dr Jiarui (Albert) Zhou</span>
+        <span><strong>Co-Supervisor:</strong> Prof Luisa Orsini</span>
+        <span><strong>Latest run:</strong> 2026-05-14</span>
+        <span><strong>Policy:</strong> metadata first, no large raw sequencing downloads</span>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div>
+        <section>
+          <h2 class="section-title">Background And Aim</h2>
+          <p>
+            Public toxicogenomics data can support predictive ecotoxicology, but usable studies are difficult to find because repository metadata, chemical names, controls, processed files, and phenotype evidence are inconsistent.
+          </p>
+          <p>
+            The aim was to build a reproducible research-agent system that identifies real public omics datasets, audits evidence, ranks first-analysis candidates, and keeps the workflow safe before any expensive downloads.
+          </p>
+          <div class="callout">
+            <strong>Scientific priority:</strong> connect computational outputs back to chemical exposure, transcriptomic perturbation, pathway response, phenotype, adverse outcome relevance, and later <em>Daphnia magna</em> transfer.
+          </div>
+        </section>
+
+        <section style="margin-top: 10mm;">
+          <h2 class="section-title">Agent Workflow</h2>
+          <div class="flow">
+            <div class="step"><strong>Discover</strong>GEO, SRA, BioStudies, prepared searches for Atlas, LINCS, CTD</div>
+            <div class="step"><strong>Curate</strong>Species, modality, dose, duration, controls, tissue, metadata gaps</div>
+            <div class="step"><strong>Audit</strong>Accessions, links, publications, supplementary file candidates</div>
+            <div class="step"><strong>Rank</strong>Chapter 3 relevance, Daphnia transfer, feasibility, limitations</div>
+          </div>
+          <table>
+            <tr><th>Agent</th><th>Main output</th></tr>
+            <tr><td>DatasetDiscoveryAgent</td><td>data_inventory.csv</td></tr>
+            <tr><td>ChemicalOntologyAgent</td><td>chemical_ontology_mapped.csv</td></tr>
+            <tr><td>EvidenceAuditAgent</td><td>evidence_audit.csv</td></tr>
+            <tr><td>RiskAndLimitationAgent</td><td>risk_and_limitations.csv</td></tr>
+            <tr><td>SupervisorReportAgent</td><td>weekly_supervisor_update.md</td></tr>
+          </table>
+        </section>
+
+        <section style="margin-top: 10mm;">
+          <h2 class="section-title">Data Integrity Guardrails</h2>
+          <ul>
+            <li>No fabricated accessions.</li>
+            <li>Every dataset row requires a source link.</li>
+            <li>Confirmed and inferred metadata are separated.</li>
+            <li>Missing dose, duration, tissue, control, publication, and processed-file evidence are flagged.</li>
+            <li>Large FASTQ/BAM/SRA downloads remain disabled unless explicitly approved.</li>
+          </ul>
+        </section>
+      </div>
+
+      <div>
+        <section>
+          <h2 class="section-title">Current Outcome</h2>
+          <div class="metrics">
+            <div class="metric"><strong>25</strong><span>public metadata records captured</span></div>
+            <div class="metric"><strong>12</strong><span>Daphnia-focused records</span></div>
+            <div class="metric"><strong>8</strong><span>records with processed-like files detected</span></div>
+            <div class="metric"><strong>0</strong><span>QA issues from lightweight checks</span></div>
+            <div class="metric"><strong>23</strong><span>figure suggestions generated</span></div>
+            <div class="metric"><strong>25</strong><span>thesis-linking rows generated</span></div>
+          </div>
+          <div class="callout">
+            <strong>Risk profile:</strong> High 17, Medium 6, Low 2. Most high-risk records need manual confirmation of dose, controls, processed matrices, or publication evidence.
+          </div>
+        </section>
+
+        <section style="margin-top: 10mm;">
+          <h2 class="section-title">Top Dataset Candidates</h2>
+          <table>
+            <tr>
+              <th>Rank</th>
+              <th>Accession</th>
+              <th>Species</th>
+              <th>Evidence</th>
+              <th>Score</th>
+            </tr>
+            <tr>
+              <td>1</td>
+              <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131587">GSE131587</a></td>
+              <td><em>Daphnia magna</em></td>
+              <td>Single and combined neuroactive drug responses, PMID 31517487</td>
+              <td>12.0</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149738">GSE149738</a></td>
+              <td><em>Daphnia magna</em></td>
+              <td>Microplastic exposure with apical endpoint context</td>
+              <td>12.0</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE156769">GSE156769</a></td>
+              <td><em>Daphnia magna</em></td>
+              <td>Ionic liquid exposure, bulk RNA-seq, PMID 33199138</td>
+              <td>12.0</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE245268">GSE245268</a></td>
+              <td><em>Daphnia magna</em></td>
+              <td>PFAS exposure, 24 h, PMID 38450772</td>
+              <td>12.0</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE269991">GSE269991</a></td>
+              <td><em>Daphnia magna</em></td>
+              <td>66.7 to 0.021 uM, 24 h, control evidence, 15 counts-matrix-like files</td>
+              <td>12.0</td>
+            </tr>
+          </table>
+        </section>
+
+        <section style="margin-top: 10mm;">
+          <h2 class="section-title">Best First Direction</h2>
+          <p>
+            The strongest first-analysis direction is a <em>Daphnia magna</em>-first Chapter 3/5 bridge. <strong>GSE245268</strong> and <strong>GSE269991</strong> are attractive because both involve transcriptomics-based points of departure, explicit chemical exposure, processed supplementary evidence, and direct relevance to predictive ecotoxicology.
+          </p>
+          <ul>
+            <li>PFAS case study: GSE245268</li>
+            <li>Great Lakes contaminants case study: GSE269991</li>
+            <li>Optional mixture bridge: GSE131587</li>
+            <li>Spatial/method bridge: GSE206294</li>
+          </ul>
+        </section>
+      </div>
+
+      <div>
+        <section>
+          <h2 class="section-title">Planned Chapter 3 Figures</h2>
+          <ol>
+            <li>Dataset inventory heatmap: modality, species, controls, phenotype, processed-data evidence, missing metadata.</li>
+            <li>Daphnia-first shortlist panel: chemical class, exposure duration, tissue/cell type, and source evidence.</li>
+            <li>First-analysis volcano plot and heatmap after confirming a processed expression matrix.</li>
+            <li>Pathway interpretation panel using GO, Reactome, KEGG, and toxicology-relevant pathways.</li>
+            <li>Cross-species transfer panel comparing direct gene mapping with pathway-level mapping to <em>Daphnia magna</em>.</li>
+          </ol>
+        </section>
+
+        <section style="margin-top: 10mm;">
+          <h2 class="section-title">Limitations</h2>
+          <div class="callout risk">
+            The system has identified candidate datasets, not thesis-ready biological conclusions.
+          </div>
+          <ul>
+            <li>Missing metadata remains common for dose, tissue/cell type, controls, and publication links.</li>
+            <li>GEO processed-file detection is improved; SRA and BioStudies still need source-specific file-list parsing.</li>
+            <li>Daphnia gene annotation and orthology remain uncertain and require conservative pathway-level interpretation.</li>
+            <li>Cross-dataset comparisons will need careful handling of species, platform, dose, and study-design differences.</li>
+          </ul>
+        </section>
+
+        <section style="margin-top: 10mm;">
+          <h2 class="section-title">Next Steps</h2>
+          <ol>
+            <li>Manually verify GSE245268, GSE269991, and GSE131587 source records and supplementary files.</li>
+            <li>Download one small processed count matrix after confirming file size and relevance.</li>
+            <li>Create a reproducible preprocessing notebook for the first dataset.</li>
+            <li>Run differential-expression and generate gene-level signatures.</li>
+            <li>Convert gene-level effects into pathway-level and toxicology interpretation.</li>
+            <li>Record uncertainty before making Daphnia transfer or AOP claims.</li>
+          </ol>
+        </section>
+
+        <section style="margin-top: 10mm;">
+          <h2 class="section-title">Take-Home Message</h2>
+          <p>
+            The outcome is a working, reproducible, metadata-first research-agent system that identifies real toxicogenomics datasets, prioritises <em>Daphnia magna</em> candidates, flags evidence gaps, and prepares the first Chapter 3 analysis without unsafe large-data downloads.
+          </p>
+        </section>
+      </div>
+    </div>
+
+    <footer>
+      <div><strong>Repository outputs:</strong> data_inventory.csv, top_10_datasets.csv, source_file_audit.csv, risk_and_limitations.csv</div>
+      <div><strong>Safety:</strong> processed metadata first; raw sequencing downloads disabled unless approved</div>
+      <div><strong>Evidence boundary:</strong> all accessions are public-source candidates requiring source-record confirmation before thesis conclusions</div>
+    </footer>
+  </main>
+</body>
+</html>

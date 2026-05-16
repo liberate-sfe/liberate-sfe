@@ -1,0 +1,55 @@
+{
+  "thesis_title": "Omics and Phenotypic Data Integration for Predictive Ecotoxicology and Chemical Risk Assessment",
+  "student": "Feier Shi",
+  "affiliation": "School of Biosciences, University of Birmingham — CERJ–PARC Surge Cohort",
+  "primary_supervisor": "Dr Jiarui (Albert) Zhou",
+  "co_supervisor": "Prof Luisa Orsini",
+  "overall_aim": "Develop a computational framework for integrating omics and phenotypic data to support predictive ecotoxicology and chemical risk assessment, using Daphnia magna as the focal sentinel species.",
+  "central_thread": "chemical exposure -> molecular perturbation -> cell/tissue response -> phenotype/adverse outcome relevance -> Daphnia transfer",
+  "chapters": [
+    {
+      "chapter": "Chapter 1",
+      "title": "General Introduction",
+      "data_need": "No primary dataset analysis; thesis framing and motivation."
+    },
+    {
+      "chapter": "Chapter 2",
+      "title": "Literature Review",
+      "data_need": "Dataset landscape and methodological gap mapping across omics, phenotypes, NAMs, AOPs, cross-species transfer, and mixtures."
+    },
+    {
+      "chapter": "Chapter 3",
+      "title": "Mapping Chemical-Induced Transcriptomic Responses Across Resolutions",
+      "data_need": "Open public chemical-perturbation transcriptomic datasets across bulk, single-cell, spatial, and cross-species contexts."
+    },
+    {
+      "chapter": "Chapter 4",
+      "title": "Linking Spatial Molecular Perturbations to Tissue-, Organ-, or Organism-Level Phenotypic Outcomes",
+      "data_need": "Spatial transcriptomics, histology, micro-CT, imaging, behavioural, or closest analogue datasets with chemical perturbation or phenotype anchors."
+    },
+    {
+      "chapter": "Chapter 5",
+      "title": "Transfer of Spatial Toxicogenomic Knowledge to Daphnia magna",
+      "data_need": "Daphnia magna chemical-response, tissue atlas, reference annotation, and phenotype-linked datasets."
+    }
+  ],
+  "priority_modalities": [
+    "bulk RNA-seq",
+    "microarray",
+    "single-cell RNA-seq",
+    "spatial transcriptomics",
+    "micro-CT",
+    "histology",
+    "behaviour",
+    "phenotype"
+  ],
+  "priority_species": [
+    "Daphnia magna",
+    "Danio rerio",
+    "Rattus norvegicus",
+    "Mus musculus",
+    "Homo sapiens",
+    "Drosophila melanogaster"
+  ]
+}
+

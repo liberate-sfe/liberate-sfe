@@ -1,0 +1,38 @@
+2026-05-14 01:17:03,766 INFO Starting Biosciences omics workflow
+2026-05-14 01:17:03,766 INFO Large raw-data downloads are disabled
+2026-05-14 01:17:11,876 WARNING NCBI sra esummary request failed for {'db': 'sra', 'id': '42504351', 'retmode': 'json', 'tool': 'biosci_omics_agent'}: 429 Client Error: Too Many Requests for url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=sra&id=42504351&retmode=json&tool=biosci_omics_agent
+2026-05-14 01:17:13,614 WARNING NCBI sra esummary request failed for {'db': 'sra', 'id': '38409298', 'retmode': 'json', 'tool': 'biosci_omics_agent'}: 429 Client Error: Too Many Requests for url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=sra&id=38409298&retmode=json&tool=biosci_omics_agent
+2026-05-14 01:17:22,226 INFO Discovery records: 24
+2026-05-14 01:17:24,985 WARNING NCBI sra esummary request failed for {'db': 'sra', 'id': '39626881', 'retmode': 'json', 'tool': 'biosci_omics_agent'}: 429 Client Error: Too Many Requests for url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=sra&id=39626881&retmode=json&tool=biosci_omics_agent
+2026-05-14 01:17:31,936 INFO Daphnia records: 11
+2026-05-14 01:17:31,974 INFO Workflow complete
+2026-05-14 01:18:05,743 INFO Starting Biosciences omics workflow
+2026-05-14 01:18:05,743 INFO Large raw-data downloads are disabled
+2026-05-14 01:18:41,223 INFO Discovery records: 25
+2026-05-14 01:19:00,861 INFO Daphnia records: 12
+2026-05-14 01:19:00,897 INFO Workflow complete
+2026-05-14 03:05:12,782 INFO Starting Biosciences omics workflow
+2026-05-14 03:05:12,783 INFO Large raw-data downloads are disabled
+2026-05-14 03:05:48,058 INFO Discovery records: 25
+2026-05-14 03:06:07,614 INFO Daphnia records: 12
+2026-05-14 03:06:07,671 INFO Workflow complete
+2026-05-14 03:06:40,767 INFO Starting Biosciences omics workflow
+2026-05-14 03:06:40,767 INFO Large raw-data downloads are disabled
+2026-05-14 03:07:16,358 INFO Discovery records: 25
+2026-05-14 03:07:35,997 INFO Daphnia records: 12
+2026-05-14 03:07:36,042 INFO Workflow complete
+2026-05-14 09:58:56,162 INFO Starting Biosciences omics workflow
+2026-05-14 09:58:56,162 INFO Large raw-data downloads are disabled
+2026-05-14 09:59:31,404 INFO Discovery records: 25
+2026-05-14 09:59:50,992 INFO Daphnia records: 12
+2026-05-14 09:59:59,402 INFO Workflow complete
+2026-05-14 10:00:53,836 INFO Starting Biosciences omics workflow
+2026-05-14 10:00:53,839 INFO Large raw-data downloads are disabled
+2026-05-14 10:01:29,930 INFO Discovery records: 25
+2026-05-14 10:01:49,213 INFO Daphnia records: 12
+2026-05-14 10:01:57,781 INFO Workflow complete
+2026-05-14 22:21:28,881 INFO Starting Biosciences omics workflow
+2026-05-14 22:21:28,881 INFO Large raw-data downloads are disabled
+2026-05-14 22:22:04,384 INFO Discovery records: 25
+2026-05-14 22:22:24,173 INFO Daphnia records: 12
+2026-05-14 22:22:33,151 INFO Workflow complete

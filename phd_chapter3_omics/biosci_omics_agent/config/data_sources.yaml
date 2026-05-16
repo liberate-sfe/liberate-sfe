@@ -1,0 +1,47 @@
+{
+  "live_sources": {
+    "geo": {
+      "name": "NCBI GEO DataSets",
+      "base_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/",
+      "robots_or_terms": "Use NCBI E-utilities with rate limits and optional email/API key."
+    },
+    "sra": {
+      "name": "NCBI SRA",
+      "base_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/",
+      "robots_or_terms": "Use NCBI E-utilities with rate limits and optional email/API key."
+    },
+    "biostudies": {
+      "name": "EMBL-EBI BioStudies / ArrayExpress",
+      "base_url": "https://www.ebi.ac.uk/biostudies/api/v1/search",
+      "robots_or_terms": "Use the documented BioStudies API and modest page sizes."
+    }
+  },
+  "prepared_search_sources": [
+    {
+      "name": "Expression Atlas",
+      "url_template": "https://www.ebi.ac.uk/gxa/search?query={query}",
+      "notes": "Manual/API follow-up needed to identify experiment accession and processed matrix availability."
+    },
+    {
+      "name": "Single Cell Expression Atlas",
+      "url_template": "https://www.ebi.ac.uk/gxa/sc/search?query={query}",
+      "notes": "Manual/API follow-up needed for single-cell experiment structure and cell metadata."
+    },
+    {
+      "name": "LINCS / L1000",
+      "url_template": "https://clue.io/search?query={query}",
+      "notes": "Use CLUE/LINCS documented access methods before downloading any large matrices."
+    },
+    {
+      "name": "Comparative Toxicogenomics Database",
+      "url_template": "https://ctdbase.org/search/?type=keyword&query={query}",
+      "notes": "Use CTD for chemical-gene-disease context and evidence, not as a primary expression-data repository."
+    },
+    {
+      "name": "Daphnia Genome / community resources",
+      "url_template": "https://www.google.com/search?q={query}+Daphnia+magna+genome+transcriptome+public+data",
+      "notes": "Prepared follow-up query only; verify any candidate against repository metadata before use."
+    }
+  ]
+}
+

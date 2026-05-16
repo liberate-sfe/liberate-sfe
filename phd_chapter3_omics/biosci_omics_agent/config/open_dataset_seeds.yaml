@@ -1,0 +1,112 @@
+{
+  "notes": "Seed accessions are used as traceable starting points for official metadata verification. Do not treat them as final thesis datasets until source records are manually checked.",
+  "geo_accessions": [
+    {
+      "accession": "GSE269991",
+      "thesis_relevance": "Chapter 3 and Chapter 5",
+      "reason": "Daphnia magna chemical transcriptomic points of departure; strong first-analysis candidate."
+    },
+    {
+      "accession": "GSE245268",
+      "thesis_relevance": "Chapter 3 and Chapter 5",
+      "reason": "Daphnia magna PFAS transcriptomics; useful for chemical class case study."
+    },
+    {
+      "accession": "GSE156769",
+      "thesis_relevance": "Chapter 3 and Chapter 5",
+      "reason": "Daphnia magna RNA-seq after ionic liquid exposure."
+    },
+    {
+      "accession": "GSE131587",
+      "thesis_relevance": "Chapter 3, mixture extension, and Chapter 5",
+      "reason": "Daphnia magna single and mixture neuroactive drug transcriptomic responses."
+    },
+    {
+      "accession": "GSE13169",
+      "thesis_relevance": "Chapter 3 and Chapter 5",
+      "reason": "Daphnia magna metals and ordnance-related compound microarray exposure."
+    },
+    {
+      "accession": "GSE122265",
+      "thesis_relevance": "Chapter 3 and Chapter 5",
+      "reason": "Daphnia magna copper/arsenic and mixture transcriptomic stress responses."
+    },
+    {
+      "accession": "GSE264123",
+      "thesis_relevance": "Chapter 5",
+      "reason": "Daphnia magna tissue/anatomy transcriptomic atlas for annotation and transfer."
+    },
+    {
+      "accession": "GSE149738",
+      "thesis_relevance": "Chapter 3 and Chapter 5",
+      "reason": "Daphnia magna transcriptomic and apical responses to polyethylene microplastic."
+    },
+    {
+      "accession": "GSE117243",
+      "thesis_relevance": "Chapter 4 and Chapter 5",
+      "reason": "Daphnia magna behavioural/life-history context with transcriptomics; not chemical but phenotype-linking analogue."
+    },
+    {
+      "accession": "GSE13866",
+      "thesis_relevance": "Chapter 3 and Chapter 5",
+      "reason": "Daphnia magna nickel and binary metal mixture microarray exposure."
+    },
+    {
+      "accession": "GSE150821",
+      "thesis_relevance": "Chapter 3 and Chapter 5",
+      "reason": "Daphnia magna herbicide paraquat sensitivity and RNA-seq."
+    },
+    {
+      "accession": "GSE42084",
+      "thesis_relevance": "Chapter 3",
+      "reason": "Zebrafish developmental chemical perturbation case study candidate."
+    },
+    {
+      "accession": "GSE10082",
+      "thesis_relevance": "Chapter 3",
+      "reason": "Rat TCDD cross-species toxicogenomics comparison candidate."
+    },
+    {
+      "accession": "GSE57815",
+      "thesis_relevance": "Chapter 3",
+      "reason": "DrugMatrix toxicogenomics-style rat liver resource candidate."
+    },
+    {
+      "accession": "GSE57811",
+      "thesis_relevance": "Chapter 3",
+      "reason": "DrugMatrix kidney toxicogenomics-style resource candidate."
+    },
+    {
+      "accession": "GSE92742",
+      "thesis_relevance": "Chapter 3",
+      "reason": "LINCS L1000 large-scale chemical perturbation expression resource."
+    },
+    {
+      "accession": "GSE139944",
+      "thesis_relevance": "Chapter 3",
+      "reason": "Single-cell/sci-Plex chemical perturbation resource candidate."
+    },
+    {
+      "accession": "GSE206294",
+      "thesis_relevance": "Chapter 3 and Chapter 4",
+      "reason": "Spatial toxicogenomics/TCDD-style case-study candidate from previous shortlist."
+    }
+  ],
+  "non_geo_sources": [
+    {
+      "accession": "E-MTAB-798",
+      "database": "BioStudies/ArrayExpress",
+      "source_link": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-798",
+      "thesis_relevance": "Chapter 3",
+      "reason": "Open TG-GATEs toxicogenomics-style resource for bulk microarray and pathology context."
+    },
+    {
+      "accession": "10x Visium public datasets",
+      "database": "10x Genomics public datasets",
+      "source_link": "https://www.10xgenomics.com/datasets",
+      "thesis_relevance": "Chapter 4 methods analogue",
+      "reason": "Spatial transcriptomics plus histology-like image data; useful for method prototyping if chemical exposure datasets are unavailable."
+    }
+  ]
+}
+

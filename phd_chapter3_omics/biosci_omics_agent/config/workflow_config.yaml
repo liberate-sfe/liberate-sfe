@@ -1,0 +1,47 @@
+{
+  "project_name": "biosci_omics_agent",
+  "chapter": "Chapter 3",
+  "analysis_focus": "Mapping Chemical-Induced Transcriptomic Responses Across Resolutions",
+  "allow_large_downloads": false,
+  "request_timeout_seconds": 30,
+  "rate_limit_seconds": 0.7,
+  "max_request_retries": 3,
+  "ncbi_email": "",
+  "discovery": {
+    "max_results_per_term_per_source": 3,
+    "sources": {
+      "geo": true,
+      "sra": true,
+      "biostudies": true
+    }
+  },
+  "ranking": {
+    "top_n": 10
+  },
+  "downloads": {
+    "max_processed_file_mb": 50,
+    "download_processed_files": false,
+    "download_raw_files": false
+  },
+  "source_file_audit": {
+    "enabled": true,
+    "max_datasets_per_run": 25,
+    "max_files_per_dataset": 30,
+    "rate_limit_seconds": 0.25
+  },
+  "chemical_ontology": {
+    "synonym_groups": {
+      "PFAS": ["PFAS", "perfluoro", "PFOA", "PFOS", "GenX"],
+      "PFOA": ["PFOA", "perfluorooctanoic acid"],
+      "PFOS": ["PFOS", "perfluorooctanesulfonic acid"],
+      "cadmium": ["cadmium", "Cd", "CdCl2"],
+      "lead": ["lead", "Pb"],
+      "mercury": ["mercury", "Hg", "methylmercury"],
+      "arsenic": ["arsenic", "As"],
+      "pesticide": ["pesticide", "insecticide", "herbicide", "fungicide"],
+      "TCDD / dioxin": ["TCDD", "dioxin", "2,3,7,8-tetrachlorodibenzo-p-dioxin"],
+      "bisphenol A": ["bisphenol A", "BPA"],
+      "estradiol": ["estradiol", "E2"]
+    }
+  }
+}

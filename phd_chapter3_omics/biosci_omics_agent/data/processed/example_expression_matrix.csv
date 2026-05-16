@@ -1,0 +1,5 @@
+gene_id,control_1,control_2,treated_1,treated_2
+gene_A,100,98,145,151
+gene_B,50,48,40,38
+gene_C,20,22,21,23
+gene_D,8,9,30,28
